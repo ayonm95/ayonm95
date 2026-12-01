@@ -185,6 +185,7 @@
   <g transform="translate(418.6, 228.6)"><rect x="-22" y="-14" width="44" height="20" rx="5" fill="#0f172a" stroke="#334155" stroke-width="0.8" /><text x="0" y="0" fill="#cbd5e1" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-weight="700" text-anchor="middle">Sep</text></g>
   <g transform="translate(554.6, 266.7)"><rect x="-22" y="-14" width="44" height="20" rx="5" fill="#0f172a" stroke="#334155" stroke-width="0.8" /><text x="0" y="0" fill="#cbd5e1" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-weight="700" text-anchor="middle">Oct</text></g>
   <g transform="translate(724.6, 314.3)"><rect x="-22" y="-14" width="44" height="20" rx="5" fill="#0f172a" stroke="#334155" stroke-width="0.8" /><text x="0" y="0" fill="#cbd5e1" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-weight="700" text-anchor="middle">Nov</text></g>
+  <g transform="translate(860.6, 352.4)"><rect x="-22" y="-14" width="44" height="20" rx="5" fill="#0f172a" stroke="#334155" stroke-width="0.8" /><text x="0" y="0" fill="#cbd5e1" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-weight="700" text-anchor="middle">Dec</text></g>
   </g>
 
   <!-- Weekday Axis Labels -->
@@ -2213,6 +2214,14 @@
 
 </g>
 <g>
+  <polygon points="758.1,398.1 784.6,405.5 765.9,418.0 739.4,410.6" fill="#0d1520" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="0.75" />
+  <!-- Stone Terrace -->
+  <polygon points="759.2,400.9 778.3,406.2 764.8,415.2 745.7,409.9" fill="#0f1c24" stroke="#1f3b4c" stroke-width="0.6" />
+  <!-- Illuminated Pool -->
+  <circle cx="762.0" cy="408.0" r="3.2" fill="#0284c7" opacity="0.6" />
+  <circle cx="762.0" cy="408.0" r="1.5" fill="#38bdf8" opacity="0.9" filter="url(#edgeGlow)" />
+</g>
+<g>
   <polygon points="652.1,436.6 678.6,444.0 659.9,456.5 633.4,449.0" fill="#0d1520" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="0.75" />
   <!-- Stone Terrace -->
   <polygon points="653.2,439.4 672.3,444.7 658.8,453.7 639.7,448.3" fill="#0f1c24" stroke="#1f3b4c" stroke-width="0.6" />
@@ -2268,7 +2277,7 @@
 
   <g transform="translate(24, 626)">
     <text x="0" y="0" fill="#94a3b8" font-size="13" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-weight="500">
-      <tspan fill="#39d353" font-weight="700">986 contributions</tspan> recorded from <tspan fill="#f8fafc">2026-08-23</tspan> to <tspan fill="#f8fafc">2026-11-30</tspan>
+      <tspan fill="#39d353" font-weight="700">986 contributions</tspan> recorded from <tspan fill="#f8fafc">2026-08-23</tspan> to <tspan fill="#f8fafc">2026-12-01</tspan>
     </text>
   </g>
 
