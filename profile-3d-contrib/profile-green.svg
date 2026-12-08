@@ -2288,6 +2288,11 @@
   <circle cx="685.2" cy="426.9" r="1.5" fill="#38bdf8" opacity="0.9" filter="url(#edgeGlow)" />
 </g>
 <g>
+  <polygon points="757.2,396.5 782.1,403.5 764.9,415.2 740.1,408.2" fill="#0d1520" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="0.75" />
+  <polygon points="758.3,399.1 776.2,404.1 763.8,412.6 745.9,407.5" fill="#12261c" stroke="#1f4e34" stroke-width="0.6" />
+  <circle cx="761.1" cy="405.8" r="2.8" fill="#2ea043" opacity="0.8" />
+</g>
+<g>
   <polygon points="659.3,432.6 684.2,439.5 667.0,451.2 642.2,444.3" fill="#0d1520" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="0.75" />
   <polygon points="660.4,435.2 678.3,440.2 666.0,448.6 648.1,443.6" fill="#12261c" stroke="#1f4e34" stroke-width="0.6" />
   <circle cx="663.2" cy="441.9" r="2.8" fill="#2ea043" opacity="0.8" />
@@ -2334,7 +2339,7 @@
 
   <g transform="translate(24, 626)">
     <text x="0" y="0" fill="#94a3b8" font-size="13" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-weight="500">
-      <tspan fill="#39d353" font-weight="700">993 contributions</tspan> recorded from <tspan fill="#f8fafc">2026-08-23</tspan> to <tspan fill="#f8fafc">2026-12-07</tspan>
+      <tspan fill="#39d353" font-weight="700">993 contributions</tspan> recorded from <tspan fill="#f8fafc">2026-08-23</tspan> to <tspan fill="#f8fafc">2026-12-08</tspan>
     </text>
   </g>
 
