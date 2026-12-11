@@ -153,7 +153,7 @@
 
       <rect x="210" y="0" width="180" height="22" rx="11" fill="#0b1c14" stroke="#22c55e" stroke-width="1" />
       <circle cx="222" cy="11" r="3.5" fill="#4ade80" filter="url(#edgeGlow)" />
-      <text x="234" y="15" fill="#4ade80" font-size="11" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',monospace" font-weight="700">1014 CONTRIBUTIONS</text>
+      <text x="234" y="15" fill="#4ade80" font-size="11" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',monospace" font-weight="700">1028 CONTRIBUTIONS</text>
     </g>
   </g>
 
@@ -164,7 +164,7 @@
   <g transform="translate(24, 68)">
     <rect x="0" y="0" width="135" height="34" rx="7" fill="#0b131f" stroke="#1e2d42" stroke-width="1" />
     <text x="12" y="15" fill="#64748b" font-size="9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-weight="700" letter-spacing="0.8">ACTIVE DAYS</text>
-    <text x="12" y="28" fill="#f8fafc" font-size="12" font-family="monospace" font-weight="700">52 Days <tspan fill="#39d353">(46%)</tspan></text>
+    <text x="12" y="28" fill="#f8fafc" font-size="12" font-family="monospace" font-weight="700">54 Days <tspan fill="#39d353">(48%)</tspan></text>
   </g>
 
   <g transform="translate(170, 68)">
@@ -2366,10 +2366,53 @@
   <polygon points="639.0,375.7 653.0,379.6 643.3,386.1 629.4,382.2" fill="#0369a1" stroke="#ffffff" stroke-opacity="0.4" stroke-width="0.6" opacity="0.95" />
 
 </g>
-<g>
-  <polygon points="713.2,426.5 738.1,433.5 720.9,445.2 696.1,438.2" fill="#0d1520" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="0.75" />
-  <polygon points="714.3,429.1 732.2,434.1 719.8,442.6 701.9,437.5" fill="#12261c" stroke="#1f4e34" stroke-width="0.6" />
-  <circle cx="717.1" cy="435.8" r="2.8" fill="#2ea043" opacity="0.8" />
+<g filter="url(#violetGlow)" >
+  <!-- Right Shadow Facade -->
+  <polygon points="720.9,445.2 738.1,433.5 738.1,311.5 720.9,323.2" fill="#5b21b6" stroke="#c084fc" stroke-width="0.75" />
+  <!-- Front Sunlit Facade -->
+  <polygon points="696.1,438.2 720.9,445.2 720.9,323.2 696.1,316.2" fill="#6d28d9" stroke="#c084fc" stroke-width="0.75" />
+  <!-- Facade Stories & Windows -->
+  <line x1="696.1" y1="424.7" x2="720.9" y2="431.6" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7" />
+  <line x1="720.9" y1="431.6" x2="738.1" y2="419.9" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.6" />
+  <line x1="696.1" y1="411.1" x2="720.9" y2="418.1" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7" />
+  <line x1="720.9" y1="418.1" x2="738.1" y2="406.4" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.6" />
+  <line x1="696.1" y1="397.5" x2="720.9" y2="404.5" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7" />
+  <line x1="720.9" y1="404.5" x2="738.1" y2="392.8" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.6" />
+  <line x1="696.1" y1="384.0" x2="720.9" y2="390.9" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7" />
+  <line x1="720.9" y1="390.9" x2="738.1" y2="379.2" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.6" />
+  <line x1="696.1" y1="370.4" x2="720.9" y2="377.4" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7" />
+  <line x1="720.9" y1="377.4" x2="738.1" y2="365.7" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.6" />
+  <line x1="696.1" y1="356.9" x2="720.9" y2="363.8" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7" />
+  <line x1="720.9" y1="363.8" x2="738.1" y2="352.1" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.6" />
+  <line x1="696.1" y1="343.3" x2="720.9" y2="350.3" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7" />
+  <line x1="720.9" y1="350.3" x2="738.1" y2="338.6" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.6" />
+  <line x1="696.1" y1="329.8" x2="720.9" y2="336.7" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7" />
+  <line x1="720.9" y1="336.7" x2="738.1" y2="325.0" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.6" />
+  <line x1="704.3" y1="440.5" x2="704.3" y2="318.5" stroke="#ffffff" stroke-opacity="0.15" stroke-width="0.6" stroke-dasharray="2,2" />
+  <line x1="712.7" y1="442.9" x2="712.7" y2="320.9" stroke="#ffffff" stroke-opacity="0.15" stroke-width="0.6" stroke-dasharray="2,2" />
+  <polygon points="700.0,434.4 705.5,434.4 705.5,427.4 700.0,427.4" fill="#f3e8ff" opacity="0.55" /><polygon points="710.5,434.4 715.9,434.4 715.9,427.4 710.5,427.4" fill="#f3e8ff" opacity="0.55" /><polygon points="700.0,420.9 705.5,420.9 705.5,413.8 700.0,413.8" fill="#f3e8ff" opacity="0.55" /><polygon points="710.5,420.9 715.9,420.9 715.9,413.8 710.5,413.8" fill="#f3e8ff" opacity="0.55" /><polygon points="700.0,407.3 705.5,407.3 705.5,400.3 700.0,400.3" fill="#f3e8ff" opacity="0.55" /><polygon points="710.5,407.3 715.9,407.3 715.9,400.3 710.5,400.3" fill="#f3e8ff" opacity="0.55" /><polygon points="700.0,393.7 705.5,393.7 705.5,386.7 700.0,386.7" fill="#f3e8ff" opacity="0.55" /><polygon points="710.5,393.7 715.9,393.7 715.9,386.7 710.5,386.7" fill="#f3e8ff" opacity="0.55" /><polygon points="700.0,380.2 705.5,380.2 705.5,373.1 700.0,373.1" fill="#f3e8ff" opacity="0.55" /><polygon points="710.5,380.2 715.9,380.2 715.9,373.1 710.5,373.1" fill="#f3e8ff" opacity="0.55" /><polygon points="700.0,366.6 705.5,366.6 705.5,359.6 700.0,359.6" fill="#f3e8ff" opacity="0.55" /><polygon points="710.5,366.6 715.9,366.6 715.9,359.6 710.5,359.6" fill="#f3e8ff" opacity="0.55" /><polygon points="700.0,353.1 705.5,353.1 705.5,346.0 700.0,346.0" fill="#f3e8ff" opacity="0.55" /><polygon points="710.5,353.1 715.9,353.1 715.9,346.0 710.5,346.0" fill="#f3e8ff" opacity="0.55" /><polygon points="700.0,339.5 705.5,339.5 705.5,332.5 700.0,332.5" fill="#f3e8ff" opacity="0.55" /><polygon points="710.5,339.5 715.9,339.5 715.9,332.5 710.5,332.5" fill="#f3e8ff" opacity="0.55" />
+  <!-- Rooftop Parapet Surface -->
+  <polygon points="713.2,304.5 738.1,311.5 720.9,323.2 696.1,316.2" fill="#7c3aed" stroke="#c084fc" stroke-width="1.0" />
+  <!-- Inset Mechanical Penthouse / Sky Terrace -->
+  <polygon points="714.9,308.6 728.8,312.5 719.2,319.1 705.3,315.2" fill="#6d28d9" stroke="#ffffff" stroke-opacity="0.4" stroke-width="0.6" opacity="0.95" />
+
+</g>
+<g >
+  <!-- Right Shadow Facade -->
+  <polygon points="698.9,460.2 716.1,448.5 716.1,412.5 698.9,424.2" fill="#065f46" stroke="#34d399" stroke-width="0.75" />
+  <!-- Front Sunlit Facade -->
+  <polygon points="674.1,453.2 698.9,460.2 698.9,424.2 674.1,417.2" fill="#047857" stroke="#34d399" stroke-width="0.75" />
+  <!-- Facade Stories & Windows -->
+  <line x1="674.1" y1="441.2" x2="698.9" y2="448.2" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7" />
+  <line x1="698.9" y1="448.2" x2="716.1" y2="436.5" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.6" />
+  <line x1="674.1" y1="429.2" x2="698.9" y2="436.2" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7" />
+  <line x1="698.9" y1="436.2" x2="716.1" y2="424.5" stroke="#ffffff" stroke-opacity="0.12" stroke-width="0.6" />
+
+  <!-- Rooftop Parapet Surface -->
+  <polygon points="691.2,405.5 716.1,412.5 698.9,424.2 674.1,417.2" fill="#059669" stroke="#34d399" stroke-width="1.0" />
+  <!-- Inset Mechanical Penthouse / Sky Terrace -->
+  <polygon points="692.9,409.6 706.8,413.5 697.2,420.1 683.3,416.2" fill="#047857" stroke="#ffffff" stroke-opacity="0.4" stroke-width="0.6" opacity="0.95" />
+
 </g>
 
   <!-- Peak Tower Callout -->
@@ -2388,7 +2431,7 @@
 
   <g transform="translate(24, 626)">
     <text x="0" y="0" fill="#94a3b8" font-size="13" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-weight="500">
-      <tspan fill="#39d353" font-weight="700">1014 contributions</tspan> recorded from <tspan fill="#f8fafc">2026-08-23</tspan> to <tspan fill="#f8fafc">2026-12-10</tspan>
+      <tspan fill="#39d353" font-weight="700">1028 contributions</tspan> recorded from <tspan fill="#f8fafc">2026-08-23</tspan> to <tspan fill="#f8fafc">2026-12-11</tspan>
     </text>
   </g>
 
