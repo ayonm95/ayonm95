@@ -206,7 +206,7 @@ def contract():
         [("pragma ", KW), ("solidity ", P), ("^0.8.24", NUM), (";", P)],
         [],
         [("/// @title  ", CM), ("Ayon Moitra", GREEN), (" · backend & smart-contract engineer", CM)],
-        [("/// @notice ", CM), ("Bengaluru, IN · Ranchi-born · shipping on Sepolia & Amoy", CM)],
+        [("/// @notice ", CM), ("Bengaluru, IN · shipping on Sepolia & Amoy", CM)],
         [("contract ", KW), ("AyonMoitra ", GOLD), ("is ", KW), ("Engineer", TY), (", ", P), ("Builder ", TY), ("{", P)],
         arr("web3", ["Solidity", "Hardhat", "Ethers.js", "EIP-712", "Merkle proofs"]),
         arr("backend", ["Java", "TypeScript", "Node.js", "PostgreSQL", "MongoDB", "Python"]),
