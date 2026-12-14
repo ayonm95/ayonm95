@@ -279,70 +279,66 @@ def contract():
 PROJECTS = [
     # name, repo, icon, accent, tagline (2 lines), stack, metric label, metric
     ("FitMe", "fitme-mobile-app", "fitness-pulse.svg", PINK,
-     ["Cross-platform health & workout tracker", "with real-time Firestore sync."],
-     "Flutter · Dart · Firebase", "auth", "Firebase Auth + live sync"),
+     ["Health & workout tracker with live sync."],
+     "Flutter · Dart · Firebase", "auth", "Firebase Auth"),
     ("Student ERP", "student-erp", "student-cap.svg", CYAN,
-     ["Academic ERP with Admin & Student portals", "and role-based access control."],
+     ["Academic ERP with role-based portals."],
      "Node.js · Express · MongoDB · React", "auth", "JWT · RBAC"),
     ("Nightowler", "nightowler", "night-owl.svg", GOLD,
-     ["Native macOS clamshell guardian that keeps", "AI agents running with the lid closed."],
-     "Swift 5.9 · SwiftUI · IOKit · AppleSMC", "kernel", "IOKit power assertions"),
+     ["Keeps AI agents alive with the lid closed."],
+     "Swift 5.9 · SwiftUI · IOKit · AppleSMC", "kernel", "IOKit · zero-sleep"),
     ("QuizGenius", "quizgenius-extension", "lightning-ai.svg", ORANGE,
-     ["MV3 extension that parses quiz DOMs and", "reasons through MCQs on Moodle."],
-     "JavaScript · Manifest V3 · Groq API", "model", "Groq 120B chain-of-thought"),
+     ["Reasons through MCQs on Moodle LMS."],
+     "JavaScript · Manifest V3 · Groq API", "model", "Groq 120B CoT"),
     ("Sonder", "sonder-web3-fintech", "music-wave.svg", VIOLET,
-     ["Royalty engine: Web Audio streaming, GAAP", "double-entry ledger, Merkle payouts."],
-     "TypeScript · Merkle Trees · Polygon Amoy", "sig", "EIP-712 gasless attestations"),
+     ["Royalty engine with GAAP ledger and Merkle payouts."],
+     "TypeScript · Merkle Trees · Polygon Amoy", "sig", "EIP-712 · Merkle"),
     ("PharmaTree", "pharmatree", "pharma-capsule.svg", GREEN,
-     ["Pharma supply chain: 5-tier packaging", "provenance + anti-counterfeit QR checks."],
-     "Solidity · Hardhat · Next.js · EVM", "tests", "89/89 · 156 automated, all green"),
+     ["Pharma supply chain with QR anti-counterfeit."],
+     "Solidity · Hardhat · Next.js · EVM", "tests", "89/89 tests passing"),
 ]
 
 
 def blocks():
-    W, H = 400, 236
-    parent = "0x" + "0" * 64
+    W, H = 400, 150
     out = []
     for n, (name, repo, ic, acc, tag, stack, mk, mv) in enumerate(PROJECTS, start=1):
-        h = "0x" + keccak256(f"{parent}|{n}|ayonm95/{repo}".encode())
-        style = ("@keyframes conf{0%{width:0}70%,100%{width:" + str(W - 48) + "px}}.bar{animation:conf 4.2s cubic-bezier(.3,.7,.2,1) infinite}"
-                 "@keyframes glow{0%,100%{opacity:.35}50%{opacity:.9}}.glow{animation:glow 2.8s ease-in-out infinite}"
+        style = ("@keyframes shine{from{stroke-dashoffset:520}to{stroke-dashoffset:-120}}"
+                 ".shine{stroke-dasharray:90 430;animation:shine 4.5s linear infinite}"
+                 "@keyframes glow{0%,100%{opacity:.45}50%{opacity:1}}.glow{animation:glow 3s ease-in-out infinite}"
                  "@keyframes dash{to{stroke-dashoffset:-20}}.link{animation:dash 1.2s linear infinite}")
-        defs = (f'<linearGradient id="hd" x1="0" x2="1"><stop offset="0" stop-color="{acc}" stop-opacity=".16"/>'
-                f'<stop offset=".7" stop-color="{acc}" stop-opacity="0"/></linearGradient>'
-                f'<linearGradient id="br" x1="0" x2="1"><stop offset="0" stop-color="{acc}" stop-opacity=".25"/>'
-                f'<stop offset="1" stop-color="{acc}"/></linearGradient>')
-        b = (f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="12" fill="{BG}" stroke="{EDGE}"/>'
-             f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="12" fill="url(#hd)"/>'
-             f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="12" stroke="{acc}" stroke-opacity=".55" class="glow"/>')
-        # header row
-        b += t(20, 28, tspans([("BLOCK ", DIM), (f"#{n:06d}", acc)]), size=10.5, weight=700, extra=' letter-spacing="1.2"')
+        defs = (f'<linearGradient id="gb" x1="0" y1="0" x2="1" y2="1">'
+                f'<stop offset="0" stop-color="{acc}"/><stop offset=".55" stop-color="{VIOLET}"/><stop offset="1" stop-color="{CYAN}"/></linearGradient>'
+                f'<linearGradient id="gf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{acc}" stop-opacity=".22"/>'
+                f'<stop offset=".6" stop-color="{VIOLET}" stop-opacity=".06"/><stop offset="1" stop-color="{BG}" stop-opacity="0"/></linearGradient>'
+                f'<linearGradient id="gc" x1="0" x2="1"><stop offset="0" stop-color="{acc}" stop-opacity=".35"/>'
+                f'<stop offset="1" stop-color="{acc}" stop-opacity=".9"/></linearGradient>'
+                f'<clipPath id="cp"><rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="14"/></clipPath>'
+                f'<radialGradient id="gr" cx="1" cy="0" r="1"><stop offset="0" stop-color="{acc}" stop-opacity=".35"/>'
+                f'<stop offset="1" stop-color="{acc}" stop-opacity="0"/></radialGradient>')
+        b = (f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="14" fill="{BG}"/>'
+             f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="14" fill="url(#gf)"/>'
+             f'<g clip-path="url(#cp)"><circle cx="{W - 30}" cy="20" r="110" fill="url(#gr)"/></g>'
+             f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="14" stroke="url(#gb)" stroke-opacity=".45" stroke-width="1.5" class="glow"/>'
+             f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="14" stroke="#ffffff" stroke-opacity=".8" stroke-width="1.5" class="shine"/>')
         head = "HEAD" if n == len(PROJECTS) else "finalized"
-        pw = 16 + len(head) * 6.6
-        b += (f'<rect x="{W - 20 - pw}" y="14" width="{pw}" height="19" rx="9.5" fill="{acc}" fill-opacity=".1" stroke="{acc}" stroke-opacity=".6"/>'
-              + t(W - 20 - pw / 2, 27.5, head, acc, 9.5, 700, anchor="middle"))
-        # icon + title
-        b += f'<svg x="18" y="44" width="40" height="40" viewBox="0 0 32 32" overflow="visible">{icon_inner(ic, f"b{n}")}</svg>'
-        b += t(68, 63, escape(name), WHITE, 19, 800, SANS)
-        b += t(68, 80, f"github.com/ayonm95/{repo}", DIM, 10)
-        for i, ln in enumerate(tag):
-            b += t(20, 106 + i * 15, escape(ln), "#c9d1d9", 11.4, 400, SANS)
-        # key/value ledger
-        kv = [("hash", short(h, 10, 8), WHITE), ("parent", short(parent, 10, 8) + ("  (genesis)" if n == 1 else ""), DIM),
-              ("txs", stack, CYAN), (mk, mv, acc)]
-        for i, (k, v, c) in enumerate(kv):
-            y = 148 + i * 15.5
-            b += t(20, y, k, "#6e7681", 10.5) + t(78, y, escape(v), c, 10.5, 600 if k == mk else 400)
-        # confirmations bar
-        b += f'<rect x="24" y="{H - 18}" width="{W - 48}" height="4" rx="2" fill="#161b22"/>'
-        b += f'<rect x="24" y="{H - 18}" width="{W - 48}" height="4" rx="2" fill="url(#br)" class="bar"/>'
-        # chain link nubs on the sides
-        b += (f'<line x1="0" y1="{H / 2}" x2="10" y2="{H / 2}" stroke="{acc}" stroke-width="2" stroke-dasharray="4 6" class="link"/>'
-              f'<line x1="{W - 10}" y1="{H / 2}" x2="{W}" y2="{H / 2}" stroke="{acc}" stroke-width="2" stroke-dasharray="4 6" class="link"/>')
+        b += t(20, 30, tspans([("BLOCK ", DIM), (f"#{n:06d}", acc)]), size=10, weight=700, extra=' letter-spacing="1.2"')
+        pw = 16 + len(head) * 6.4
+        b += (f'<rect x="{W - 20 - pw}" y="16" width="{pw}" height="18" rx="9" fill="{acc}" fill-opacity=".12" stroke="{acc}" stroke-opacity=".6"/>'
+              + t(W - 20 - pw / 2, 28.5, head, acc, 9, 700, anchor="middle"))
+        b += f'<svg x="18" y="44" width="36" height="36" viewBox="0 0 32 32" overflow="visible">{icon_inner(ic, f"b{n}")}</svg>'
+        b += t(64, 63, escape(name), WHITE, 18, 800, SANS)
+        b += t(64, 78, escape(stack), DIM, 10)
+        b += t(20, 104, escape(tag[0]), "#c9d1d9", 12, 400, SANS)
+        # metric chip with gradient fill
+        cw = 18 + len(mv) * 6.2
+        b += (f'<rect x="20" y="{H - 34}" width="{cw:.0f}" height="20" rx="10" fill="url(#gc)" fill-opacity=".18" stroke="{acc}" stroke-opacity=".5"/>'
+              + t(20 + cw / 2, H - 20, escape(mv), acc, 10.5, 700, anchor="middle"))
+        b += (f'<line x1="0" y1="{H / 2}" x2="8" y2="{H / 2}" stroke="{acc}" stroke-width="2" stroke-dasharray="4 6" class="link"/>'
+              f'<line x1="{W - 8}" y1="{H / 2}" x2="{W}" y2="{H / 2}" stroke="{acc}" stroke-width="2" stroke-dasharray="4 6" class="link"/>')
         fname = f"block-{repo}.svg"
         write(fname, svg(W, H, b, style, defs))
         out.append((name, repo, fname))
-        parent = h
     return out
 
 
