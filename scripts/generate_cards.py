@@ -347,13 +347,13 @@ def hire_tx(sel):
     W, H = 800, 238
     style = ("@keyframes c{0%{width:0}85%,100%{width:" + str(W - 64) + "px}}.prog{animation:c 6s cubic-bezier(.4,.1,.2,1) infinite}"
              "@keyframes p{0%,100%{opacity:1}50%{opacity:.3}}.pulse{animation:p 1.3s ease-in-out infinite}"
-             "@keyframes spin{to{transform:rotate(360deg)}}")
+             "@keyframes spin{to{transform:rotate(360deg)}}.spin{transform-box:fill-box;transform-origin:center;animation:spin 1.2s linear infinite}")
     defs = (f'<linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="{BLUE}"/><stop offset=".5" stop-color="{VIOLET}"/>'
             f'<stop offset="1" stop-color="{GREEN}"/></linearGradient>')
     b = window(W, H, "mempool · tx 0x" + keccak256(b"hire ayonm95")[:12] + "…",
                t(W - 110, 21.5, "awaiting signature", GOLD, 10, 700, anchor="end", cls="pulse"))
-    b += (f'<path d="M{W - 99} 17.5 a 6 6 0 1 1 0.01 0" stroke="{GOLD}" stroke-width="2" stroke-dasharray="20 18" fill="none" '
-          f'style="transform-origin:{W - 99}px 23.5px;animation:spin 1.4s linear infinite"/>')
+    b += (f'<circle cx="{W - 99}" cy="17.5" r="5" stroke="{GOLD}" stroke-width="2" stroke-dasharray="22 10" stroke-linecap="round" fill="none" '
+          f'class="spin"/>')
     rows = [
         ("from", [("0xYOU", WHITE), ("  // recruiter · founder · eng manager", "#6e7681")]),
         ("to", [("AyonMoitra.sol", GOLD), ("  @ github.com/ayonm95", "#6e7681")]),
