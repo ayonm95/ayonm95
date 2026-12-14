@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="236" viewBox="0 0 400 236" role="img" fill="none">
+<defs><linearGradient id="hd" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity=".16"/><stop offset=".7" stop-color="#38bdf8" stop-opacity="0"/></linearGradient><linearGradient id="br" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity=".25"/><stop offset="1" stop-color="#38bdf8"/></linearGradient><style><![CDATA[@keyframes conf{0%{width:0}70%,100%{width:352px}}.bar{animation:conf 4.2s cubic-bezier(.3,.7,.2,1) infinite}@keyframes glow{0%,100%{opacity:.35}50%{opacity:.9}}.glow{animation:glow 2.8s ease-in-out infinite}@keyframes dash{to{stroke-dashoffset:-20}}.link{animation:dash 1.2s linear infinite}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+]]></style></defs>
+<rect x="0.5" y="0.5" width="399" height="235" rx="12" fill="#0a0e14" stroke="#212836"/><rect x="0.5" y="0.5" width="399" height="235" rx="12" fill="url(#hd)"/><rect x="0.5" y="0.5" width="399" height="235" rx="12" stroke="#38bdf8" stroke-opacity=".55" class="glow"/><text x="20" y="28" fill="#f0f6fc" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="700" text-anchor="start" letter-spacing="1.2"><tspan fill="#8b949e">BLOCK </tspan><tspan fill="#38bdf8">#000002</tspan></text><rect x="304.6" y="14" width="75.4" height="19" rx="9.5" fill="#38bdf8" fill-opacity=".1" stroke="#38bdf8" stroke-opacity=".6"/><text x="342.3" y="27.5" fill="#38bdf8" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="700" text-anchor="middle">finalized</text><svg x="18" y="44" width="40" height="40" viewBox="0 0 32 32" overflow="visible">
+  <defs>
+    <linearGradient id="b2capTopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a5b4fc" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+    <linearGradient id="b2capBaseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#3730a3" />
+    </linearGradient>
+    <linearGradient id="b2tasselGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="50%" stop-color="#facc15" />
+      <stop offset="100%" stop-color="#ca8a04" />
+    </linearGradient>
+    <filter id="b2capGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.8" flood-color="#818cf8" flood-opacity="0.6" />
+    </filter>
+
+    <style>
+      @keyframes capTilt {
+        0%, 100% {
+          transform: translateY(0px) rotate(0deg);
+        }
+        50% {
+          transform: translateY(-2.5px) rotate(2deg);
+        }
+      }
+
+      @keyframes swingTassel {
+        0%, 100% {
+          transform: rotate(-18deg);
+        }
+        50% {
+          transform: rotate(20deg);
+        }
+      }
+
+      .cap-body {
+        transform-origin: 16px 16px;
+        animation: capTilt 2.6s ease-in-out infinite;
+      }
+
+      .tassel-sway {
+        transform-origin: 16px 8px;
+        animation: swingTassel 1.6s ease-in-out infinite;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .cap-body, .tassel-sway {
+          animation: none !important;
+        }
+      }
+    </style>
+  </defs>
+
+  <g class="cap-body" filter="url(#b2capGlow)">
+    <!-- Skull Cap Base Underneath -->
+    <path d="M10 13 L10 19 C10 22.5 13 24 16 24 C19 24 22 22.5 22 19 L22 13 Z" fill="url(#b2capBaseGrad)" stroke="#818cf8" stroke-width="0.8" />
+
+    <!-- White Diploma Scroll Underneath with Red Ribbon -->
+    <g transform="translate(16, 27)">
+      <rect x="-10" y="-2" width="20" height="4" rx="2" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8" />
+      <rect x="-2" y="-2" width="4" height="4" fill="#ef4444" />
+    </g>
+
+    <!-- Diamond Mortarboard Top -->
+    <polygon points="16,4 30,10.5 16,16 2,10.5" fill="url(#b2capTopGrad)" stroke="#c7d2fe" stroke-width="1" stroke-linejoin="round" />
+
+    <!-- Center Button -->
+    <ellipse cx="16" cy="10" rx="2.2" ry="1.4" fill="#facc15" />
+
+    <!-- Hanging Swaying Tassel -->
+    <g class="tassel-sway">
+      <path d="M16 10 C21 11 25 14 26 18" stroke="#facc15" stroke-width="1.8" fill="none" stroke-linecap="round" />
+      <rect x="24" y="17" width="3.5" height="7" rx="1.5" fill="url(#b2tasselGold)" stroke="#ca8a04" stroke-width="0.6" />
+      <circle cx="25.75" cy="17" r="1.5" fill="#facc15" />
+    </g>
+  </g>
+</svg><text x="68" y="63" fill="#f0f6fc" font-family="ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" font-size="19" font-weight="800" text-anchor="start">Student ERP</text><text x="68" y="80" fill="#8b949e" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start">github.com/ayonm95/student-erp</text><text x="20" y="106" fill="#c9d1d9" font-family="ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" font-size="11.4" font-weight="400" text-anchor="start">Academic ERP with Admin &amp; Student portals</text><text x="20" y="121" fill="#c9d1d9" font-family="ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" font-size="11.4" font-weight="400" text-anchor="start">and role-based access control.</text><text x="20" y="148.0" fill="#6e7681" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="400" text-anchor="start">hash</text><text x="78" y="148.0" fill="#f0f6fc" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="400" text-anchor="start">0x0717d04116…4453e4ee</text><text x="20" y="163.5" fill="#6e7681" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="400" text-anchor="start">parent</text><text x="78" y="163.5" fill="#8b949e" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="400" text-anchor="start">0x5723897f74…cbb2a357</text><text x="20" y="179.0" fill="#6e7681" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="400" text-anchor="start">txs</text><text x="78" y="179.0" fill="#38bdf8" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="400" text-anchor="start">Node.js · Express · MongoDB · React</text><text x="20" y="194.5" fill="#6e7681" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="400" text-anchor="start">auth</text><text x="78" y="194.5" fill="#38bdf8" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="600" text-anchor="start">JWT · RBAC</text><rect x="24" y="218" width="352" height="4" rx="2" fill="#161b22"/><rect x="24" y="218" width="352" height="4" rx="2" fill="url(#br)" class="bar"/><line x1="0" y1="118.0" x2="10" y2="118.0" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 6" class="link"/><line x1="390" y1="118.0" x2="400" y2="118.0" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 6" class="link"/>
+</svg>

@@ -25,6 +25,13 @@
   - Integrated PharmaTree, Sonder, QuizGenius, Nightowler, Student ERP, and FitMe.
   - Added Nightowler macOS background clamshell guardian with custom SVG badge.
 
+- [x] **On-chain README cards (`assets/cards/`, `scripts/generate_cards.py`)**:
+  - Scrolling chain-status ledger strip replaces the shields badges.
+  - `AyonMoitra.sol` contract card replaces `stack.json` (real keccak-256 `hire(bytes32)` selector).
+  - Projects rendered as hash-linked block-explorer cards, genesis (FitMe) to HEAD (PharmaTree).
+  - Contact section as a pending `hire()` mempool transaction with custom "sign with" buttons.
+  - Hash-chain section dividers with a travelling packet.
+
 ---
 
 ## ⏳ In-Progress Work (`[-]`)
