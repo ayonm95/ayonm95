@@ -2499,6 +2499,14 @@
 
 </g>
 <g>
+  <polygon points="715.0,422.9 738.4,429.4 722.0,440.3 698.6,433.8" fill="#0d1520" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="0.75" />
+  <!-- Stone Terrace -->
+  <polygon points="716.0,425.3 732.8,430.0 721.0,437.9 704.2,433.2" fill="#0f1c24" stroke="#1f3b4c" stroke-width="0.6" />
+  <!-- Illuminated Pool -->
+  <circle cx="718.5" cy="431.6" r="3.2" fill="#0284c7" opacity="0.6" />
+  <circle cx="718.5" cy="431.6" r="1.5" fill="#38bdf8" opacity="0.9" filter="url(#edgeGlow)" />
+</g>
+<g>
   <polygon points="643.0,442.5 666.4,449.0 650.0,459.9 626.6,453.4" fill="#0d1520" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="0.75" />
   <polygon points="644.0,444.9 660.8,449.6 649.0,457.5 632.2,452.8" fill="#12261c" stroke="#1f4e34" stroke-width="0.6" />
   <circle cx="646.5" cy="451.2" r="2.8" fill="#2ea043" opacity="0.8" />
@@ -2520,7 +2528,7 @@
 
   <g transform="translate(24, 626)">
     <text x="0" y="0" fill="#94a3b8" font-size="13" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-weight="500">
-      <tspan fill="#39d353" font-weight="700">1046 contributions</tspan> recorded from <tspan fill="#f8fafc">2026-08-23</tspan> to <tspan fill="#f8fafc">2026-12-16</tspan>
+      <tspan fill="#39d353" font-weight="700">1046 contributions</tspan> recorded from <tspan fill="#f8fafc">2026-08-23</tspan> to <tspan fill="#f8fafc">2026-12-17</tspan>
     </text>
   </g>
 
