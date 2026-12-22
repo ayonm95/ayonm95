@@ -2505,12 +2505,25 @@
 
 </g>
 <g>
+  <polygon points="794.0,389.3 817.4,395.8 801.0,406.7 777.6,400.2" fill="#0d1520" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="0.75" />
+  <!-- Stone Terrace -->
+  <polygon points="795.0,391.7 811.8,396.4 800.0,404.3 783.2,399.6" fill="#0f1c24" stroke="#1f3b4c" stroke-width="0.6" />
+  <!-- Illuminated Pool -->
+  <circle cx="797.5" cy="398.0" r="3.2" fill="#0284c7" opacity="0.6" />
+  <circle cx="797.5" cy="398.0" r="1.5" fill="#38bdf8" opacity="0.9" filter="url(#edgeGlow)" />
+</g>
+<g>
   <polygon points="701.0,422.9 724.4,429.4 708.0,440.3 684.6,433.8" fill="#0d1520" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="0.75" />
   <!-- Stone Terrace -->
   <polygon points="702.0,425.3 718.8,430.0 707.0,437.9 690.2,433.2" fill="#0f1c24" stroke="#1f3b4c" stroke-width="0.6" />
   <!-- Illuminated Pool -->
   <circle cx="704.5" cy="431.6" r="3.2" fill="#0284c7" opacity="0.6" />
   <circle cx="704.5" cy="431.6" r="1.5" fill="#38bdf8" opacity="0.9" filter="url(#edgeGlow)" />
+</g>
+<g>
+  <polygon points="773.0,403.3 796.4,409.8 780.0,420.7 756.6,414.2" fill="#0d1520" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="0.75" />
+  <polygon points="774.0,405.7 790.8,410.4 779.0,418.3 762.2,413.6" fill="#12261c" stroke="#1f4e34" stroke-width="0.6" />
+  <circle cx="776.5" cy="412.0" r="2.8" fill="#2ea043" opacity="0.8" />
 </g>
 <g>
   <polygon points="629.0,442.5 652.4,449.0 636.0,459.9 612.6,453.4" fill="#0d1520" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="0.75" />
@@ -2559,7 +2572,7 @@
 
   <g transform="translate(24, 626)">
     <text x="0" y="0" fill="#94a3b8" font-size="13" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-weight="500">
-      <tspan fill="#39d353" font-weight="700">1049 contributions</tspan> recorded from <tspan fill="#f8fafc">2026-08-23</tspan> to <tspan fill="#f8fafc">2026-12-20</tspan>
+      <tspan fill="#39d353" font-weight="700">1049 contributions</tspan> recorded from <tspan fill="#f8fafc">2026-08-23</tspan> to <tspan fill="#f8fafc">2026-12-22</tspan>
     </text>
   </g>
 
